@@ -1,0 +1,278 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.successHeader {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.successIcon {
+  width: 4rem;
+  height: 4rem;
+  background-color: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem auto;
+}
+
+.checkIcon {
+  width: 2rem;
+  height: 2rem;
+  color: white;
+}
+
+.successTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-foreground);
+  margin: 0 0 0.5rem 0;
+}
+
+.successMessage {
+  color: var(--color-muted-foreground);
+  font-size: 1.125rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.bookingDetails {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.bookingCard,
+.businessCard {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+  margin: 0;
+}
+
+.bookingId {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-muted);
+  padding: 0.5rem 0.75rem;
+  border-radius: calc(var(--radius) / 2);
+}
+
+.idLabel {
+  font-size: 0.75rem;
+  color: var(--color-muted-foreground);
+  font-weight: 500;
+}
+
+.idValue {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+  font-family: monospace;
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detailItem {
+  display: flex;
+  gap: 1rem;
+}
+
+.detailIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: rgba(16, 185, 129, 0.1);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-primary);
+}
+
+.detailContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.detailLabel {
+  font-size: 0.875rem;
+  color: var(--color-muted-foreground);
+  font-weight: 500;
+}
+
+.detailValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+}
+
+.detailSubtext {
+  font-size: 0.875rem;
+  color: var(--color-muted-foreground);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.phoneIcon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.businessInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.businessName {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+  margin: 0;
+}
+
+.businessDescription {
+  color: var(--color-muted-foreground);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.businessContact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-muted-foreground);
+}
+
+.contactIcon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.whatsappButton,
+.newBookingButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 1;
+}
+
+.whatsappButton {
+  background-color: #25d366;
+  border: 1px solid #25d366;
+  color: white;
+}
+
+.whatsappButton:hover {
+  background-color: #128c7e;
+  border-color: #128c7e;
+}
+
+.newBookingButton {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  color: var(--color-foreground);
+}
+
+.newBookingButton:hover {
+  background-color: var(--color-accent);
+}
+
+.buttonIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.footer {
+  background-color: var(--color-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.footerText {
+  font-size: 0.875rem;
+  color: var(--color-muted-foreground);
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .bookingDetails {
+    grid-template-columns: 1fr;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .successHeader {
+    padding: 1.5rem;
+  }
+
+  .successTitle {
+    font-size: 1.5rem;
+  }
+}
